@@ -1,0 +1,5 @@
+# Shipment Manager design
+Brief: single-page, keyboard-first receiving workstation for Box For Less staff, preserving CSV-based Odoo hand-off. Keep warehouse data on this device; no network services.
+Concept options: (1) packing manifest, quiet paper grid and scan pulse (fit 5/5); (2) loading dock control tower, dark data wall (fit 3/5); (3) shipping label editor, barcode-led cards (fit 4/5). Choose manifest: physical count and exceptions prioritised over decorative chrome.
+Concept: a digital receiving manifest. Motion: snap/settle on scan and button press, no disruptive animation during scanning. At rest still to preserve focus.
+System: white #fff, slate-50 #f5f7fa, navy #132840, blue #1763c9, emerald #147a52, amber #a15b08. Segoe UI/system sans, monospace identifiers. One 12px radius, quiet borders, compact dense tables. Desktop: masthead > PO metadata > metrics > scanner/reconciliation history > review table; mobile: stack, horizontally scroll only table. Print-only manifest. No remote fonts, trackers or animation dependencies; CSS reduced-motion support. Keep native HTML/JS/CSS and offline workflow. No data transmitted to Odoo.

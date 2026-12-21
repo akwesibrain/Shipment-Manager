@@ -1,0 +1,16 @@
+# Local environment, test output and receiving records
+.env
+.env.*
+*.log
+node_modules/
+data/
+exports/
+backups/
+screenshots/
+*.csv
+shipment-*.json
+shipment-*.xml
+shipment-*.pdf
+*.sqlite
+*.sqlite3
+*.db
